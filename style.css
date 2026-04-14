@@ -1,0 +1,40 @@
+
+:root { 
+  --color-borde :#dc16b8;
+  --color-texto: #100a10f9;
+  --ancho-maximo: 1800px;
+  --color-fondo:#d6d6d6;
+}
+
+
+* {
+  margin: 4;
+  padding: 0;
+  box-sizing: border-box;
+  border-radius: 16px;
+  --color-background: rgba(67, 9, 106, 0.628);
+  }
+
+  body {
+  font-family: Arial, Alasassy-caps, sans-serif, sans-serif;
+  line-height: 1.5;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+
+ul {
+  list-style: none;
+}
+
+ 
+.site-header {
+  background-color: var(--color-background);
+  --color-h1: #d44a8f;
+  --color-p: black
+  padding: 3rem 0;
+  
+}
+
+
+
